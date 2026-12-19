@@ -55,5 +55,27 @@ body {
     transform-origin: top center;
 }
 .object {
-
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-image: url("evilduck.png");
+    background-size: 25px;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+#slack {
+    top: 40px;
+    left: 40px;
+}
+#drawing {
+    top: 280px;
+    left: 40px;
+}
+#flower {
+    top: 40px;
+    left: 560px;
+}
+#selfpromo {
+    top: 280px;
+    left: 560px;
 }
