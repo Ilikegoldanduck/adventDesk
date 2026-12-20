@@ -15,19 +15,33 @@ body {
     background: #eeeeee;
     z-index: 1;
 }
+.desk img{
+    width: 700px;
+    height: 400px;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
 .stage {
     position: relative;
     width: 708px;
     height: 408px;
 }
 .drawer {
+    text-align: center;
+    
+    background-image: url("drawer.png");
+    background-repeat: no-repeat;
+    background-position: center;
     position: absolute;
     box-sizing: border-box;
     width: 350px;
     height: 150px;
     border: 3px solid green;
-    background: #cccccc;
     z-index: 0;
+}
+p {
+    color: white;
 }
 .stage, .drawer {
     transition: transform 0.6s;
@@ -49,14 +63,6 @@ body {
     margin-left: -188px;
     transition: transform 0.6s;
 }
-#flower-drawer {
-    top: 50%;
-    left: 8px;
-    width: 180px;
-    height: 180px;
-    margin-top: -90px;
-    transition: transform 0.6s;
-}
 #selfpromo-drawer {
     top: 100%;
     left: 50%;
@@ -74,10 +80,6 @@ body {
     transform: translateX(-100px);
     transition: transform 0.6s 0.2s;
 }
-.stage.open-flower {
-    transform: translateX(100px);
-    transition: transform 0.6s 0.2s;
-}
 .stage.open-selfpromo {
     transform: translateY(-100px);
     transition: transform 0.6s 0.2s;
@@ -89,10 +91,6 @@ body {
 .stage.open-drawing #drawing-drawer{
     transform: translateX(100%);
     transition: transform 0.6s 0.2s;
-}
-.stage.open-flower #flower-drawer{
-    transform: translateX(-100%);
-    transition: transform 0.6s 0.2s; 
 }
 .stage.open-selfpromo #selfpromo-drawer{
     transform: translateY(100%);
